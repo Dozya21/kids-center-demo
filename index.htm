@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио и услуги | Детское развитие и сад</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ШАПКА САЙТА -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        <span>Название / Имя</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact" class="nav-cta">Записаться</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ПЕРВЫЙ ЭКРАН (HERO) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Бережное развитие и забота о детях</span>
+        <h1>Пространство, куда ребёнок идёт с радостью, а родители спокойны</h1>
+        <p class="hero-text">
+          Развивающие занятия, подготовка к школе и услуги детского сада по современным методикам. Индивидуальный подход к каждому ребёнку.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Записаться на знакомство</a>
+          <a href="https://wa.me/77000000000?text=Здравствуйте!%20Пишу%20с%20сайта%20по%20поводу%20услуг" target="_blank" class="btn btn-outline">
+            Написать в WhatsApp
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>5+ лет</strong>
+            <span>опыта с детьми</span>
+          </div>
+          <div class="stat-item">
+            <strong>120+</strong>
+            <span>довольных семей</span>
+          </div>
+          <div class="stat-item">
+            <strong>до 8 чел.</strong>
+            <span>мини-группы</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <!-- Сюда вставишь реальное фото заказчика или центра -->
+          <div class="photo-placeholder">
+            <span>Место для главного фото<br>(занятия / педагог / интерьер)</span>
+          </div>
+          <div class="floating-tag tag-top">Мягкая адаптация без слёз</div>
+          <div class="floating-tag tag-bottom">Фотоотчёты для родителей</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О НАС / ПРЕИМУЩЕСТВА -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Почему выбирают нас</span>
+        <h2>Подход, в котором раскрывается каждый ребёнок</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Развитие через игру</h3>
+          <p>Никакой скучной зубрёжки — дети вовлекаются в процесс через творчество, логику и живое общение.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Безопасность и уют</h3>
+          <p>Продуманная среда, гипоаллергенные материалы, контроль режима дня и постоянная связь с родителями.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌱</div>
+          <h3>Индивидуальный темп</h3>
+          <p>Учитываем характер и особенности каждого малыша, помогаем мягко адаптироваться в коллективе.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Направления и программы</span>
+        <h2>Наши услуги</h2>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-age">1,5 – 3 года</div>
+          <h3>Группа раннего развития</h3>
+          <p>Развитие мелкой моторики, речи, сенсорики и мягкая социализация рядом с заботливым педагогом.</p>
+          <div class="service-footer">
+            <span class="price">от 35 000 ₸ / мес</span>
+            <button class="btn-link select-service" data-service="Группа раннего развития">Записаться →</button>
+          </div>
+        </article>
+
+        <article class="service-card featured">
+          <div class="popular-label">Популярное</div>
+          <div class="service-age">3 – 5 лет</div>
+          <h3>Мини-сад полного / неполного дня</h3>
+          <p>Комплексный уход, прогулки, творческие мастерские, развитие речи и дружелюбная атмосфера.</p>
+          <div class="service-footer">
+            <span class="price">от 65 000 ₸ / мес</span>
+            <button class="btn-link select-service" data-service="Мини-сад">Записаться →</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-age">5 – 7 лет</div>
+          <h3>Подготовка к школе</h3>
+          <p>Чтение, математика, логика, постановка руки и психологическая готовность к первому классу.</p>
+          <div class="service-footer">
+            <span class="price">от 28 000 ₸ / мес</span>
+            <button class="btn-link select-service" data-service="Подготовка к школе">Записаться →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОРТФОЛИО / ПРОЕКТЫ И ЗАНЯТИЯ -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Портфолио и атмосфера</span>
+        <h2>Как проходят наши будни и проекты</h2>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Все работы</button>
+        <button class="filter-btn" data-filter="classes">Занятия</button>
+        <button class="filter-btn" data-filter="events">Праздники</button>
+        <button class="filter-btn" data-filter="crafts">Творчество</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-category="classes">
+          <div class="portfolio-thumb">Фото занятия #1</div>
+          <div class="portfolio-info">
+            <h4>Сенсорная лаборатория</h4>
+            <p>Развитие тактильного восприятия и внимания у малышей 2–3 лет.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="crafts">
+          <div class="portfolio-thumb">Фото поделок #2</div>
+          <div class="portfolio-info">
+            <h4>Мастерская лепки и живописи</h4>
+            <p>Еженедельные творческие проекты для развития воображения.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="events">
+          <div class="portfolio-thumb">Фото утренника #3</div>
+          <div class="portfolio-info">
+            <h4>Тематические праздники</h4>
+            <p>Тёплые семейные мероприятия, где каждый ребёнок участвует с удовольствием.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Доверие родителей</span>
+        <h2>Что говорят мамы и папы</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p>«Переживали за адаптацию, но уже на третий день сын сам бежал в группу. Каждый день присылают фото и видео, видно, с какой душой относятся к детям.»</p>
+          <div class="review-author">— Айгерим, мама Арлана (3 года)</div>
+        </div>
+        <div class="review-card">
+          <p>«За полгода подготовки к школе дочка научилась уверенно читать и считать, а главное — полюбила учиться. Огромная благодарность за терпение!»</p>
+          <div class="review-author">— Мадина, мама Амина (6 лет)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- РЕКЛАМНЫЙ БЛОК + ОБРАТНАЯ СВЯЗЬ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-info">
+          <span class="promo-badge">Спецпредложение для гостей из Instagram</span>
+          <h2>Запишитесь на бесплатное пробное занятие или экскурсию</h2>
+          <p>Познакомитесь с педагогом, посмотрите условия и подберём программу под возраст вашего ребёнка.</p>
+          <ul class="contact-list">
+            <li>📍 Адрес: г. Астана / Кокшетау, ул. Примерная, 10</li>
+            <li>📞 Телефон / WhatsApp: +7 (700) 000-00-00</li>
+            <li>📸 Instagram: @ваш_аккаунт</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="leadForm">
+          <h3>Оставить заявку</h3>
+          <div class="form-group">
+            <label for="parentName">Ваше имя</label>
+            <input type="text" id="parentName" placeholder="Например, Асель" required />
+          </div>
+          <div class="form-group">
+            <label for="childAge">Возраст ребёнка</label>
+            <input type="text" id="childAge" placeholder="Например, 3 года" required />
+          </div>
+          <div class="form-group">
+            <label for="serviceSelect">Интересующая услуга</label>
+            <select id="serviceSelect">
+              <option value="Группа раннего развития">Группа раннего развития</option>
+              <option value="Мини-сад">Мини-сад</option>
+              <option value="Подготовка к школе">Подготовка к школе</option>
+              <option value="Консультация">Нужна консультация</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="phone">Номер телефона (WhatsApp)</label>
+            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Отправить в WhatsApp</button>
+          <p class="form-note">Нажимая кнопку, вы перейдёте в чат WhatsApp с заполненной заявкой.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Все права защищены.</p>
+      <p>Разработка сайта — Мансур</p>
+    </div>
+  </footer>
+
+  <!-- ПЛАВАЮЩАЯ КНОПКА WHATSAPP ДЛЯ МОБИЛЬНЫХ -->
+  <a href="https://wa.me/77000000000?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20об%20услугах" target="_blank" class="wa-float" aria-label="Написать в WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
