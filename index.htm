@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Портфолио и услуги | Детское развитие и сад</title>
-  <meta name="description" content="Развивающие занятия, подготовка к школе и услуги детского сада. Запишитесь на знакомство и пробное занятие." />
-
-  <!-- Open Graph для красивого превью в WhatsApp, Telegram и Instagram -->
-  <meta property="og:title" content="Детское развитие и сад — программы и портфолио" />
-  <meta property="og:description" content="Бережная адаптация, мини-группы, подготовка к школе и запись на пробное занятие." />
-  <meta property="og:type" content="website" />
-
+  <meta name="description" content="Развивающие занятия, мини-сад и подготовка к школе. Мини-группы до 8 детей, фотоотчёты для родителей. Запишитесь на бесплатное пробное занятие.">
+  <meta name="theme-color" content="#fffdf9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Детское развитие и сад — запись на пробное занятие">
+  <meta property="og:description" content="Мини-группы до 8 детей, мягкая адаптация, фотоотчёты для родителей.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ff7a59'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a href="#main" class="skip-link">К основному содержимому</a>
 
   <!-- ШАПКА САЙТА -->
   <header class="header">
@@ -30,11 +30,11 @@
         <a href="#about">О нас</a>
         <a href="#services">Услуги</a>
         <a href="#portfolio">Портфолио</a>
-        <a href="#faq">Вопросы</a>
+        <a href="#reviews">Отзывы</a>
         <a href="#contact" class="nav-cta">Записаться</a>
       </nav>
 
-      <button class="burger" id="burger" aria-label="Открыть меню">
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
         <span></span>
         <span></span>
         <span></span>
@@ -42,6 +42,7 @@
     </div>
   </header>
 
+  <main id="main">
   <!-- ПЕРВЫЙ ЭКРАН (HERO) -->
   <section class="hero">
     <div class="container hero-grid">
@@ -53,7 +54,7 @@
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Записаться на знакомство</a>
-          <a href="https://wa.me/77000000000?text=Здравствуйте!%20Пишу%20с%20сайта%20по%20поводу%20услуг" target="_blank" rel="noopener" class="btn btn-outline">
+          <a href="https://wa.me/77000000000" data-wa="Здравствуйте! Пишу с сайта по поводу услуг" target="_blank" rel="noopener" class="btn btn-outline">
             Написать в WhatsApp
           </a>
         </div>
@@ -75,6 +76,7 @@
 
       <div class="hero-visual">
         <div class="visual-card">
+          <!-- Сюда вставишь реальное фото заказчика или центра -->
           <div class="photo-placeholder">
             <span>Место для главного фото<br>(занятия / педагог / интерьер)</span>
           </div>
@@ -127,7 +129,7 @@
           <p>Развитие мелкой моторики, речи, сенсорики и мягкая социализация рядом с заботливым педагогом.</p>
           <div class="service-footer">
             <span class="price">от 35 000 ₸ / мес</span>
-            <button type="button" class="btn-link select-service" data-service="Группа раннего развития">Записаться →</button>
+            <button class="btn-link select-service" data-service="Группа раннего развития">Записаться →</button>
           </div>
         </article>
 
@@ -138,7 +140,7 @@
           <p>Комплексный уход, прогулки, творческие мастерские, развитие речи и дружелюбная атмосфера.</p>
           <div class="service-footer">
             <span class="price">от 65 000 ₸ / мес</span>
-            <button type="button" class="btn-link select-service" data-service="Мини-сад">Записаться →</button>
+            <button class="btn-link select-service" data-service="Мини-сад">Записаться →</button>
           </div>
         </article>
 
@@ -148,7 +150,7 @@
           <p>Чтение, математика, логика, постановка руки и психологическая готовность к первому классу.</p>
           <div class="service-footer">
             <span class="price">от 28 000 ₸ / мес</span>
-            <button type="button" class="btn-link select-service" data-service="Подготовка к школе">Записаться →</button>
+            <button class="btn-link select-service" data-service="Подготовка к школе">Записаться →</button>
           </div>
         </article>
       </div>
@@ -164,51 +166,36 @@
       </div>
 
       <div class="filter-tabs">
-        <button type="button" class="filter-btn active" data-filter="all">Все работы</button>
-        <button type="button" class="filter-btn" data-filter="classes">Занятия</button>
-        <button type="button" class="filter-btn" data-filter="events">Праздники</button>
-        <button type="button" class="filter-btn" data-filter="crafts">Творчество</button>
+        <button class="filter-btn active" aria-pressed="true" data-filter="all">Все работы</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="classes">Занятия</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="events">Праздники</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="crafts">Творчество</button>
       </div>
 
       <div class="portfolio-grid">
-        <article class="portfolio-item"
-          data-category="classes"
-          data-title="Сенсорная лаборатория"
-          data-tag="Занятия • 2–3 года"
-          data-service="Группа раннего развития"
-          data-desc="Занятия с крупами, кинетическим песком, текстурами и пальчиковыми играми для развития речи, внимания и мелкой моторики.">
-          <div class="portfolio-thumb">Фото занятия #1 (нажми для просмотра)</div>
+        <div class="portfolio-item" data-category="classes">
+          <div class="portfolio-thumb">Фото занятия #1</div>
           <div class="portfolio-info">
-            <h4>Сенсорная лаборатория</h4>
+            <h3>Сенсорная лаборатория</h3>
             <p>Развитие тактильного восприятия и внимания у малышей 2–3 лет.</p>
           </div>
-        </article>
+        </div>
 
-        <article class="portfolio-item"
-          data-category="crafts"
-          data-title="Мастерская лепки и живописи"
-          data-tag="Творчество • 3–6 лет"
-          data-service="Мини-сад"
-          data-desc="Еженедельные тематические поделки, аппликации и рисование. Учим доводить дело до результата и бережно относиться к материалам.">
-          <div class="portfolio-thumb">Фото поделок #2 (нажми для просмотра)</div>
+        <div class="portfolio-item" data-category="crafts">
+          <div class="portfolio-thumb">Фото поделок #2</div>
           <div class="portfolio-info">
-            <h4>Мастерская лепки и живописи</h4>
+            <h3>Мастерская лепки и живописи</h3>
             <p>Еженедельные творческие проекты для развития воображения.</p>
           </div>
-        </article>
+        </div>
 
-        <article class="portfolio-item"
-          data-category="events"
-          data-title="Тематические праздники"
-          data-tag="Праздники • Все группы"
-          data-service="Мини-сад"
-          data-desc="Камерные утренники и сезонные активности без стресса и заученных сценариев — с играми, музыкой и фотоотчётом для родителей.">
-          <div class="portfolio-thumb">Фото утренника #3 (нажми для просмотра)</div>
+        <div class="portfolio-item" data-category="events">
+          <div class="portfolio-thumb">Фото утренника #3</div>
           <div class="portfolio-info">
-            <h4>Тематические праздники</h4>
+            <h3>Тематические праздники</h3>
             <p>Тёплые семейные мероприятия, где каждый ребёнок участвует с удовольствием.</p>
           </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -233,50 +220,8 @@
     </div>
   </section>
 
-  <!-- ЧАСТЫЕ ВОПРОСЫ (FAQ) -->
-  <section class="section" id="faq">
-    <div class="container faq-container">
-      <div class="section-head">
-        <span class="section-subtitle">Ответы родителям</span>
-        <h2>Частые вопросы</h2>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <button type="button" class="faq-question">
-            <span>Как проходит адаптация, если ребёнок раньше не ходил в коллектив?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Начинаем с коротких визитов и мягкого знакомства без давления. Подбираем темп под ребёнка и держим связь с родителями, чтобы переход прошёл спокойно.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-question">
-            <span>Какие документы или справки нужны перед началом занятий?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Точный список зависит от выбранного формата (разовые занятия, кружок или мини-сад). После заявки подскажем актуальные требования и поможем сориентироваться по срокам.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-question">
-            <span>Что делать, если ребёнок заболел или уехал в поездку?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Предупредите нас заранее — условия переноса или перерасчёта зависят от формата абонемента и проговариваются индивидуально при записи.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- РЕКЛАМНЫЙ БЛОК + ОБРАТНАЯ СВЯЗЬ -->
-  <section class="section section-alt" id="contact">
+  <section class="section" id="contact">
     <div class="container">
       <div class="cta-box">
         <div class="cta-info">
@@ -284,11 +229,8 @@
           <h2>Запишитесь на бесплатное пробное занятие или экскурсию</h2>
           <p>Познакомитесь с педагогом, посмотрите условия и подберём программу под возраст вашего ребёнка.</p>
           <ul class="contact-list">
-            <li>📍 Адрес: укажите адрес или район</li>
-            <li>
-              📞 Телефон / WhatsApp: <strong id="phoneText">+7 (700) 000-00-00</strong>
-              <button type="button" class="copy-btn" id="copyPhoneBtn">Копировать</button>
-            </li>
+            <li>📍 Адрес: г. Астана / Кокшетау, ул. Примерная, 10</li>
+            <li>📞 Телефон / WhatsApp: +7 (700) 000-00-00</li>
             <li>📸 Instagram: @ваш_аккаунт</li>
           </ul>
         </div>
@@ -297,11 +239,11 @@
           <h3>Оставить заявку</h3>
           <div class="form-group">
             <label for="parentName">Ваше имя</label>
-            <input type="text" id="parentName" placeholder="Например, Асель" required />
+            <input type="text" id="parentName" name="name" autocomplete="given-name" placeholder="Например, Асель" required />
           </div>
           <div class="form-group">
             <label for="childAge">Возраст ребёнка</label>
-            <input type="text" id="childAge" placeholder="Например, 3 года" required />
+            <input type="text" id="childAge" name="age" inputmode="text" placeholder="Например, 3 года" required />
           </div>
           <div class="form-group">
             <label for="serviceSelect">Интересующая услуга</label>
@@ -314,7 +256,7 @@
           </div>
           <div class="form-group">
             <label for="phone">Номер телефона (WhatsApp)</label>
-            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required />
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" pattern="\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}" title="Формат: +7 (700) 000-00-00" required />
           </div>
           <button type="submit" class="btn btn-primary btn-full">Отправить в WhatsApp</button>
           <p class="form-note">Нажимая кнопку, вы перейдёте в чат WhatsApp с заполненной заявкой.</p>
@@ -322,6 +264,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ПОДВАЛ -->
   <footer class="footer">
@@ -331,24 +275,15 @@
     </div>
   </footer>
 
-  <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ПРОСМОТРА ПОРТФОЛИО -->
-  <div class="modal" id="portfolioModal" aria-hidden="true">
-    <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Закрыть окно">✕</button>
-      <span class="service-age" id="modalTag">Категория</span>
-      <h3 id="modalTitle">Название проекта</h3>
-      <div class="modal-preview" id="modalPreview">Превью работы / фото</div>
-      <p id="modalDesc">Описание проекта.</p>
-      <button type="button" class="btn btn-primary btn-full" id="modalBookBtn">Записаться на похожее занятие</button>
-    </div>
-  </div>
-
   <!-- ПЛАВАЮЩАЯ КНОПКА WHATSAPP ДЛЯ МОБИЛЬНЫХ -->
-  <a href="https://wa.me/77000000000?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20об%20услугах" target="_blank" rel="noopener" class="wa-float" aria-label="Написать в WhatsApp">
+  <a href="https://wa.me/77000000000" data-wa="Здравствуйте! Хочу узнать подробнее об услугах" target="_blank" rel="noopener" class="wa-float" aria-label="Написать в WhatsApp">
     WhatsApp
   </a>
 
   <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
