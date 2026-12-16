@@ -113,7 +113,7 @@ if (copyPhoneBtn && phoneText) {
 
 // 7. Отправка заявки в WhatsApp заказчика
 const leadForm = document.getElementById('leadForm');
-const WHATSAPP_NUMBER = '77755130922'; // Замени на реальный номер заказчика без +
+const WHATSAPP_NUMBER = '77084442475'; // Замени на реальный номер заказчика без +
 
 leadForm.addEventListener('submit', (e) => {
   e.preventDefault();
